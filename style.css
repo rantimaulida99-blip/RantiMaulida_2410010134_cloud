@@ -1,0 +1,140 @@
+/* ===== Gaya Umum ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #ff75b5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.2em;
+}
+
+/* ===== Kontainer Utama ===== */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+    justify-content: center;
+}
+
+/* ===== Kolom Kiri ===== */
+.left-column {
+    flex: 2;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    min-width: 300px;
+}
+
+.left-column h2 {
+    margin-bottom: 10px;
+    color: #ff75b5;
+}
+
+.left-column h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #ff75b5;
+}
+
+/* ===== Tabel ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    text-align: left;
+    padding: 10px;
+}
+
+th {
+    background-color: #ff75b5;
+    color: white;
+}
+
+/* ===== Form ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ff75b5;
+}
+
+button {
+    background-color: #ff75b5;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff75b5;
+}
+
+/* ===== Kolom Kanan ===== */
+.right-column {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    min-width: 250px;
+    height: fit-content;
+}
+
+.right-column img {
+    width: 250px;
+    height: 300px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+.right-column a {
+    color: #ff75b5;
+    text-decoration: none;
+}
+
+.right-column a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ff75b5;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 768px) {
+    .container {
+    flex-direction: column;
+    }
+}
